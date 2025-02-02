@@ -1,5 +1,12 @@
 # Welcome to the PREVENTIX wiki!
 
+## Collaborators
+### Scrum Master
+* Esteban Romero
+### Developers
+* Nicolás Saldarriaga
+* Esteban Romero
+
 ## Pages
 * [Product Vision Board](https://github.com/Eromero1907/PREVENTIX/wiki/PRODUCT-VISION-BOARD)
 * [Requirements Prioritisation](https://github.com/Eromero1907/PREVENTIX/wiki/REQUIREMENTS-PRIORITISATION)
