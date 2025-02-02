@@ -7,9 +7,7 @@
 * AI Appointment Suggestions
 * Login System
 # Should
-* Personalized Health Dashboard
 * Multi-Device Syncing
-* Audio Notifications
 * Prescription Management
 * Document Upload
 * Emergency Contact Alerts
@@ -18,6 +16,8 @@
 * Health Insurance Integration
 * Symptom Tracker
 * Medical Alerts
+* Audio Notifications
+* Personalized Health Dashboard
 # Won't
 * Telehealth Integration
 * Multiple User Profiles
