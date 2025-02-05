@@ -13,12 +13,12 @@
 * Emergency Contact Alerts
 # Could
 * Doctor and Specialist Finder
-* Health Insurance Integration
 * Symptom Tracker
 * Medical Alerts
 * Audio Notifications
 * Personalized Health Dashboard
+* Appointment Rescheduling
+* Health Tips & Preventive Recommendations
+* Family Member Appointment Management
 # Won't
 * Telehealth Integration
-* Multiple User Profiles
-* Health Tracker Integration
