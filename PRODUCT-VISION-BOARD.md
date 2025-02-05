@@ -1,3 +1,6 @@
+## Product Vision Board Image 
+![image](https://github.com/user-attachments/assets/783e3c40-fcbb-48b3-9eed-62f8b5bafb2d)
+
 ## Vision
 Our platform helps users stay ahead of their health by proactively scheduling routine check-ups and preventive care. With automated reminders, AI-driven insights, and seamless scheduling, it ensures users never miss important health check-ups, reducing the risk of undiagnosed conditions. More than just a reminder app, it’s a health optimization tool that encourages long-term wellness and preventive care.
 
