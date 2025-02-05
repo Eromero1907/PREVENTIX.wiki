@@ -13,3 +13,4 @@
 * [Domain Model](https://github.com/Eromero1907/PREVENTIX/wiki/DOMAIN-MODEL)
 
 ## Weekly Reports
+* [Weekly 1](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
