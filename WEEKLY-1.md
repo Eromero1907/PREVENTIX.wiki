@@ -1,4 +1,4 @@
-Weekly Report by Esteban
+## **Weekly Report by Esteban**
 
 # Report
 ## 1. Discussions & Progress So Far
@@ -38,7 +38,7 @@ Weekly Report by Esteban
 * Continue documenting project progress in the Wiki and refine the Product Vision Board.
 
 
-Weekly Report by Nicolás
+## **Weekly Report by Nicolás**
 
 # Report
 ## 1. Discussions & Progress So Far
