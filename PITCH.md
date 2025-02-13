@@ -1,0 +1,8 @@
+# Pitch Draft
+Preventix es una plataforma diseñada para prevenir enfermedades graves a través de una gestión eficiente y proactiva de la salud. Más del 60% de las enfermedades graves podrían evitarse con diagnósticos oportunos, pero la falta de organización en las citas médicas y el seguimiento de la salud llevan a diagnósticos tardíos. Por ejemplo, en el caso del cáncer de pulmón, aproximadamente el 80% de los pacientes son diagnosticados en etapas avanzadas, cuando las opciones de tratamiento son más limitadas y menos efectivas. Muchas personas, debido a su ritmo de vida o descuidos, olvidan realizarse chequeos médicos, aumentando el riesgo de complicaciones que pudieron prevenirse.
+
+Nuestro equipo está conformado por Esteban Romero, quien se desempeña como gerente de proyecto (Scrum Master), y Nicolás Saldarriaga. Ambos somos desarrolladores de Preventix y estamos comprometidos con mejorar la prevención en salud a través de la tecnología.
+
+Nuestra solución permite a los usuarios programar y recibir recordatorios de sus citas médicas, almacenar su historial médico de manera segura y acceder a sugerencias de citas optimizadas mediante inteligencia artificial. Con esta herramienta, buscamos facilitar el acceso a la prevención y eliminar los obstáculos que llevan a la postergación de revisiones médicas.
+
+A diferencia de otras plataformas de agenda médica, Preventix no solo organiza citas, sino que prioriza la prevención. Nuestra inteligencia artificial sugiere proactivamente revisiones médicas basadas en el historial del usuario, sincroniza datos con su calendario y ofrece notificaciones personalizadas. De esta forma, aseguramos que las personas tomen el control de su bienestar antes de que sea demasiado tarde.
