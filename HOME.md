@@ -19,4 +19,4 @@
 * [Weekly 3](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-3)
 
 ## Deliverables
-*
+* [Deliverable 1](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1)
