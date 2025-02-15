@@ -112,3 +112,20 @@ These references collectively underscore the critical need for a platform like P
 | **LDR03** | The system shall store users' medical history securely. | User ID (UUID), Diagnosis (Text), Prescriptions (Text), Treatment Notes (Text) | High for reads (medical history access); low for writes (occasional updates) | Users can read medical history; Doctors can update records | `MedicalRecord` (related to `User` and `Doctor`) | Data must be encrypted and accessible only to authorized users |
 | **LDR04** | The system shall store and track reminders for scheduled appointments. | Reminder ID (UUID), User ID (UUID), Appointment ID (UUID), Timestamp (DateTime), Delivery Status (String) | High for writes (sending reminders); medium for reads (viewing logs) | Users receive reminders; The system tracks reminder delivery status | `Reminder` (related to `Appointment` and `User`) | Reminders must be sent at least 24 hours before the appointment |
 | **LDR05** | The system shall store prescription information securely. | Prescription ID (UUID), User ID (UUID), Doctor ID (UUID), Medication Details (Text), Date Issued (DateTime) | Medium for reads (viewing prescriptions); low for writes (prescribing medication) | Users can view prescriptions; Doctors can issue prescriptions | `Prescription` (related to `User` and `Doctor`) | Prescriptions cannot be modified once issued |
+
+### 3.6 Design Constraints  
+
+**Intuitive and Accessible Navigation**  
+The Preventix application must include a navigation menu visible on all pages. Users should be able to easily return to the Dashboard from anywhere in the application. Breadcrumb navigation should be implemented so users always know their location within the system.  
+
+**Visual Consistency and User Experience**  
+Maintain consistent colors, fonts, and button styles across all pages to ensure a professional and cohesive interface. The color palette should align with Preventix's branding, promoting clarity and accessibility. Limit font usage to a maximum of two or three types to maintain readability and consistency.  
+
+**Informative and Functional Dashboard**
+The dashboard should provide a clear overview of the application’s features, including upcoming appointments, recent medical records, and prescription reminders. It must allow quick access to essential sections, such as "Schedule Appointment," "View Medical History," and "Prescription Management."  
+
+**Accessibility and Usability**
+Ensure that all text is easily readable by avoiding excessively small fonts and low-contrast text. Use intuitive icons to enhance understanding without relying solely on text descriptions. Forms should include clear labels and placeholders to guide users in entering the required information accurately.  
+
+**User Feedback**
+Whenever a user performs an action (e.g., scheduling an appointment, updating medical history, or uploading a document), they should receive a clear confirmation message or notification, either visual or audio-based (e.g., "Appointment successfully scheduled"). Error messages must be informative and specific, such as ❌ "Error: The selected time slot is no longer available".
