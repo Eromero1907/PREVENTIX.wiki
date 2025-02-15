@@ -210,3 +210,6 @@ Whenever a user performs an action (e.g., scheduling an appointment, updating me
 ## 4. Video
 
 ## 5. Project Management
+* [Weekly 1](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
+* [Weekly 2](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-2)
+* [Weekly 3](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-3)
