@@ -1,28 +1,28 @@
 # Deliverable 1: Project Definition and Software Requirements
 ## Table of Contents
 1. [Introduction](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#1-introduction)
+   
+   1.1 [Purpose](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#11-purpose)  
+   1.2 [Scope](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#12-scope)  
+   1.3 [Product Overview](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#13-product-overview)  
+       * 1.3.1 [Product Perspective](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#131-product-perspective)  
+       * 1.3.2 [Product Functions](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#132-product-functions)  
+       * 1.3.3 [User Characteristics](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#133-user-characteristics)  
+       * 1.3.4 [Limitations](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#134-limitations)  
+   1.4 [Definitions](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#14-definitions)  
 
-   1.1 [Purpose](#purpose)  
-   1.2 [Scope](#scope)  
-   1.3 [Product Overview](#product-overview)  
-       - 1.3.1 [Product Perspective](#product-perspective)  
-       - 1.3.2 [Product Functions](#product-functions)  
-       - 1.3.3 [User Characteristics](#user-characteristics)  
-       - 1.3.4 [Limitations](#limitations)  
-   1.4 [Definitions](#definitions)  
+2. [References](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#2-references)  
 
-2. [References](#references)  
+3. [Specific Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#3-specific-requierements)  
+   3.1 [External Interface Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#31-external-interface-requirements)  
+   3.2 [Functional Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#32-functional-requirements)  
+   3.3 [Usability Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#33-usability-requirements)  
+   3.4 [Performance Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#34-performance-requirements)  
+   3.5 [Logical Database Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#35-logical-database-requirements)  
+   3.6 [Design Constraints](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#36-design-constraints)  
 
-3. [Specific Requirements](#specific-requirements)  
-   3.1 [External Interface Requirements](#external-interface-requirements)  
-   3.2 [Functional Requirements](#functional-requirements)  
-   3.3 [Usability Requirements](#usability-requirements)  
-   3.4 [Performance Requirements](#performance-requirements)  
-   3.5 [Logical Database Requirements](#logical-database-requirements)  
-   3.6 [Design Constraints](#design-constraints)  
-
-4. [Video](#video)  
-5. [Project Management](#project-management)  
+4. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#4-video)  
+5. [Project Management](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#5-project-management)  
 
 
 ## 1. Introduction
