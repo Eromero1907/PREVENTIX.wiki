@@ -41,7 +41,41 @@ By integrating these features, Preventix will help users stay on top of their he
 
 **1.3.3 User Characteristics**
 
-**1.3.1 Limitations**
+Our target users are:  
+
+* **Busy Professionals:** Individuals with demanding schedules who need an efficient way to manage their medical appointments and prescriptions without disrupting their workflow.  
+
+* **Patients with Chronic Conditions:** Users who require regular medical visits, prescription tracking, and health monitoring to maintain their well-being.  
+
+* **Caregivers and Family Members:** Individuals managing healthcare for dependents, including elderly family members or children, who need an organized system for appointment scheduling and medical record access.  
+
+* **Tech-Savvy Users:** People who prefer digital solutions for healthcare management and are comfortable using AI-powered recommendations and automated reminders.  
+
+By addressing the needs of these user groups, Preventix ensures a seamless, proactive, and intelligent healthcare management experience.  
+
+**1.3.4 Limitations**
+
+In developing Preventix, several limitations and quality requirements must be considered to ensure its effectiveness, security, and accessibility. Below are the key factors that will guide its development and help mitigate potential challenges.  
+
+**Limitations for "Preventix"**  
+
+1. **Regulatory Compliance:** The system must adhere to healthcare data privacy regulations, such as HIPAA or GDPR, which may restrict certain functionalities. Ensuring compliance is essential for protecting sensitive user data.  
+
+2. **Hardware and Connectivity Constraints:** Users with older devices or limited internet access may experience reduced performance, particularly with real-time features like AI-powered appointment suggestions and cloud-based medical record storage.  
+
+3. **Integration with External Systems:** Preventix may be limited by API constraints from third-party services such as electronic health record (EHR) systems, cloud storage providers, or telemedicine platforms. Some integrations may have usage quotas or require additional licensing.  
+
+4. **Scalability and Performance:** High traffic during peak usage times, such as early mornings or before medical deadlines, may challenge the system’s responsiveness. Load balancing and optimization will be necessary to prevent slowdowns or downtime.  
+
+5. **Audit and Data Accuracy:** Ensuring accurate and up-to-date medical information depends on user input and external system updates. Errors in medical history entries or missed synchronization with healthcare providers could affect decision-making.  
+
+6. **Real-Time Synchronization:** Features like appointment reminders and emergency alerts rely on timely data updates. Any delay in synchronization across multiple devices or with healthcare systems could impact user experience and reliability.  
+
+7. **Security and Privacy Considerations:** Preventix will handle sensitive healthcare information, requiring robust encryption, secure authentication, and access control mechanisms. Data breaches or unauthorized access must be prevented to maintain user trust.  
+
+8. **Accessibility and Usability:** While Preventix aims for an intuitive interface, some users may have varying levels of technical proficiency. The system should include accessibility features such as screen reader support and high-contrast modes to accommodate diverse needs.  
+
+By addressing these limitations, Preventix will ensure a reliable, secure, and user-friendly healthcare management experience.  
 
 ### 1.4 Definitions
 
