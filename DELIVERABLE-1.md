@@ -29,7 +29,7 @@
 | **Medical Record Interface**       | Provides access to user medical history                         | Input from system database; output to user      | Valid medical records, encrypted data  | Text, dates    | <4 sec       | Related to appointment history and prescriptions | Medical history section | Integrated into dashboard | JSON        | HTTP GET request | "Medical records loaded successfully" |
 | **Prescription Interface**         | Allows users to view and manage their prescriptions              | Input from doctors, stored in system database   | Valid prescriptions, active medications | Text, dates    | <3 sec       | Related to medical records and pharmacy services | Prescription list         | Integrated into dashboard | JSON        | HTTP GET request | "Prescriptions loaded successfully" |
 
-## **3.2 Functional Requirements**
+### **3.2 Functional Requirements**
 
 ### **Shall**
 
