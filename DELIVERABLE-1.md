@@ -17,6 +17,19 @@
 
 ### 1.4 Definitions
 
+## 3.1 External Interface Requirements
+| Item Name                          | Purpose Description                                                 | Source of Input or Destination of Output           | Valid Range, Accuracy, and/or Tolerance | Units of Measure | Response Time | Relationships with Other Inputs/Outputs | Screen Formats/Organization | Window Formats/Organization | Data Formats | Command Formats | Confirmation Messages |
+|------------------------------------|------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------|----------------|--------------|---------------------------------|-----------------------------|----------------------------|--------------|----------------|----------------------|
+| **Appointment Setting Interface**   | Allows users to schedule and manage medical appointments         | Input from user; output to system database       | Valid appointment data, correct format | Date, time     | <5 sec       | Related to appointment scheduling          | Appointment booking form     | Integrated into dashboard   | JSON        | HTTP API request | "Appointment scheduled successfully" |
+| **Notification System Interface**  | Sends reminders via email and SMS                                | Input from system; output to email/SMS provider  | Valid recipient, valid message format  | Text, timestamp | <5 sec       | Related to appointment reminders          | Notification settings        | Integrated into user profile | JSON        | HTTP POST request | "Reminder sent successfully" |
+| **Authentication Interface**       | Allows users to log in with third-party authentication providers  | Input from OAuth providers; output to system     | Valid OAuth token, correct user data   | Text, tokens   | <3 sec       | Related to user authentication            | Login page                   | Authentication pop-up       | JSON        | OAuth 2.0 request | "Login successful" |
+| **Medical Information API**        | Retrieves doctor and hospital information                        | Input from National Health Database; output to users | Valid doctor credentials, up-to-date info | Text, links    | <3 sec       | Related to doctor selection and search    | Search results               | Integrated into search page | JSON        | HTTP GET request | "Doctor information loaded" |
+| **Document Upload Interface**      | Allows users to upload medical documents                         | Input from user; stored in cloud storage        | PDF, JPG, PNG formats; max 5MB         | File size      | <5 sec       | Related to medical history management     | File upload section          | Integrated into dashboard   | JSON, Binary | HTTP POST request | "File uploaded successfully" |
+| **User Profile Interface**         | Allows users to manage their personal information and settings   | Input from user; stored in system database      | Valid personal data format             | Text           | <3 sec       | Related to authentication and appointments | Profile settings section     | Integrated into user profile | JSON        | HTTP POST request | "Profile updated successfully" |
+| **Medical Record Interface**       | Provides access to user medical history                         | Input from system database; output to user      | Valid medical records, encrypted data  | Text, dates    | <4 sec       | Related to appointment history and prescriptions | Medical history section | Integrated into dashboard | JSON        | HTTP GET request | "Medical records loaded successfully" |
+| **Prescription Interface**         | Allows users to view and manage their prescriptions              | Input from doctors, stored in system database   | Valid prescriptions, active medications | Text, dates    | <3 sec       | Related to medical records and pharmacy services | Prescription list         | Integrated into dashboard | JSON        | HTTP GET request | "Prescriptions loaded successfully" |
+
+
 ## 3.3 Usability Requirements
 
 | ID   | Requirement | Validation Criteria |
@@ -37,7 +50,7 @@
 | PR004 | Notification Delivery Time | The system shall deliver reminders and alerts (both visual and audio) within 3 seconds after being triggered. This ensures timely notifications for users. |
 | PR005 | AI Appointment Suggestions Speed | The AI-based appointment recommendation system shall generate suggestions within 2 seconds based on user preferences and availability. |
 
-### 3.5 Logical Database Requirements
+## 3.5 Logical Database Requirements
 
 | Code  | Complete Requirement | Types of Information Used | Frequency of Use | Access Capabilities | Data Entities and Relationships | Integrity Constraints |
 |-------|----------------------|--------------------------|-----------------|----------------------|--------------------------------|----------------------|
