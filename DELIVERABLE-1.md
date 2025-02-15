@@ -20,11 +20,11 @@ We will develop a web application named Preventix, designed to help users effici
 Preventix aims to simplify healthcare management, enhance patient adherence to medical plans, and improve health outcomes by providing a user-friendly and intelligent digital solution.  
 
 ### 1.3 Product Overview
-**1.3.1 Product Perspective**
+#### 1.3.1 Product Perspective
 
 Preventix is a web application designed to centralize and optimize personal healthcare management. As a standalone digital health assistant, it operates independently and integrates seamlessly with modern web technologies for an intuitive user experience. The system will be developed using secure and scalable technologies, ensuring the confidentiality of user data. It will incorporate AI-driven appointment scheduling, cloud-based data storage, and automated reminders to improve healthcare adherence. By providing an intelligent, accessible, and user-friendly solution, Preventix will enable individuals to take proactive control of their healthcare, ensuring that medical visits, prescriptions, and health records are efficiently managed.  
 
-**1.3.2 Product Functions**
+#### 1.3.2 Product Functions
 
 The Preventix system will:  
 
@@ -39,7 +39,7 @@ The Preventix system will:
 
 By integrating these features, Preventix will help users stay on top of their healthcare needs with minimal effort, reducing the risk of missed appointments and improving overall health management.  
 
-**1.3.3 User Characteristics**
+#### 1.3.3 User Characteristics
 
 Our target users are:  
 
@@ -53,7 +53,7 @@ Our target users are:
 
 By addressing the needs of these user groups, Preventix ensures a seamless, proactive, and intelligent healthcare management experience.  
 
-**1.3.4 Limitations**
+#### 1.3.4 Limitations
 
 In developing Preventix, several limitations and quality requirements must be considered to ensure its effectiveness, security, and accessibility. Below are the key factors that will guide its development and help mitigate potential challenges.  
 
