@@ -17,6 +17,29 @@
 
 ### 1.4 Definitions
 
+## 2. References  
+
+The following sources provide supporting data and insights for the development of Preventix:  
+
+**El País.** (2025, February 15). *La salud se consolida como la principal preocupación de los colombianos y desborda al Gobierno, al Congreso y a la Justicia.* Retrieved from [El País](https://elpais.com/america-colombia/2025-02-15/la-salud-se-consolida-como-la-principal-preocupacion-de-los-colombianos-y-desborda-al-gobierno-al-congreso-y-a-la-justicia.html).  
+This article highlights the growing concern among Colombians regarding the healthcare system's challenges, emphasizing the need for innovative solutions like Preventix to address these issues.  
+
+**Instituto Nacional de Salud (INS).** (n.d.). *Boletín Epidemiológico.* Retrieved from [INS](https://www.ins.gov.co/buscador-eventos/Paginas/Vista-Boletin-Epidemilogico.aspx).  
+The INS provides updated weekly statistics on public health events in Colombia, underscoring the importance of preventive measures in healthcare.  
+
+**Ministerio de Salud y Protección Social.** (n.d.). *Promoción y Prevención.* Retrieved from [Ministerio de Salud](https://www.minsalud.gov.co/salud/Paginas/Promoci%C3%B3nyPrevenci%C3%B3n.aspx).  
+This source outlines the national strategies for health promotion and disease prevention, aligning with Preventix's mission to empower individuals in managing their health.  
+
+**Observatorio Nacional de Salud.** (n.d.). *Carga de Enfermedad.* Retrieved from [INS](https://www.ins.gov.co/Direcciones/ONS/Paginas/Carga-de-Enfermedad.aspx).  
+This resource provides insights into mortality rates and disease burden across different regions in Colombia, highlighting areas where preventive healthcare services like Preventix can make a significant impact.  
+
+**Superintendencia Nacional de Salud.** (n.d.). *Cifras y estadísticas.* Retrieved from [Supersalud](https://www.supersalud.gov.co/es-co/nuestra-entidad/cifras-y-estadisticas).  
+This source offers statistical information relevant to the healthcare sector, emphasizing the need for improved health services and preventive care solutions.  
+
+These references collectively underscore the critical need for a platform like Preventix to enhance preventive healthcare and address the pressing health concerns in Colombia.
+
+## 3. Specific Requierements
+
 ### 3.1 External Interface Requirements
 | Item Name                          | Purpose Description                                                 | Source of Input or Destination of Output           | Valid Range, Accuracy, and/or Tolerance | Units of Measure | Response Time | Relationships with Other Inputs/Outputs | Screen Formats/Organization | Window Formats/Organization | Data Formats | Command Formats | Confirmation Messages |
 |------------------------------------|------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------|----------------|--------------|---------------------------------|-----------------------------|----------------------------|--------------|----------------|----------------------|
