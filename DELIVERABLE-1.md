@@ -54,8 +54,6 @@ These references collectively underscore the critical need for a platform like P
 
 ### **3.2 Functional Requirements**
 
-### **Shall**
-
 - **(FR01)** The Preventix system shall provide secure user authentication, allowing registration and login with encrypted credentials.  
 - **(FR02)** The system shall allow users to schedule, modify, and cancel medical appointments.  
 - **(FR03)** The system shall allow users to view and manage scheduled appointments from a centralized dashboard.  
@@ -63,9 +61,6 @@ These references collectively underscore the critical need for a platform like P
 - **(FR05)** The system shall allow users to manage their personal information (name, contact details, emergency contacts).  
 - **(FR06)** The system shall allow users to update their notification and privacy settings.  
 - **(FR07)** The Preventix system shall provide the ability to upload and securely store medical documents. This functionality shall be enabled if and only if the file format and size meet system requirements.  
-
-### **Should**
-
 - **(FR08)** The Preventix system should provide the ability to sync data seamlessly across devices. This functionality should be enabled if and only if the user is logged into the same account on each device.  
 - **(FR09)** The Preventix system should provide the ability to store, view, and track prescriptions. This functionality should be enabled if and only if the user uploads valid prescription information.  
 - **(FR10)** The Preventix system should provide the ability to alert designated emergency contacts. This functionality should be enabled if and only if emergency contacts are pre-registered by the user.  
@@ -73,9 +68,6 @@ These references collectively underscore the critical need for a platform like P
 - **(FR12)** The Preventix system should provide audio notifications for upcoming appointments and health alerts. This functionality should be enabled if and only if the user activates the audio notification setting.  
 - **(FR13)** The system should provide AI-based appointment suggestions based on availability and patient history.  
 - **(FR14)** The system should send automatic notifications for upcoming appointments.  
-
-### **Could**
-
 - **(FR15)** The Preventix system could provide a search feature to locate healthcare professionals based on specialty, location, and availability.  
 - **(FR16)** The Preventix system could provide a symptom tracker to log and analyze health data over time.  
 - **(FR17)** The Preventix system could provide medical alerts based on personal health data and risk factors.  
