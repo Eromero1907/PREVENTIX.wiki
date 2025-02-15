@@ -1,7 +1,6 @@
 # Deliverable 1: Project Definition and Software Requirements
 ## Table of Contents
-1. [Introduction](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#1-introduction)
-   
+1. [Introduction](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#1-introduction)  
    1.1 [Purpose](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#11-purpose)  
    1.2 [Scope](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#12-scope)  
    1.3 [Product Overview](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1#13-product-overview)  
