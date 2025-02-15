@@ -6,9 +6,23 @@
 Preventix is a preventive healthcare management solution designed to help users take control of their health by ensuring they stay on top of medical appointments, prescriptions, and preventive check-ups. Many individuals, due to busy schedules or lack of a structured system, miss critical health appointments or fail to follow through with prescribed treatments, leading to preventable health complications. To address this issue, Preventix provides an intelligent platform that integrates AI-powered appointment suggestions, automated reminders, and secure medical record storage. The system enables users to proactively manage their healthcare by offering timely notifications, easy access to medical history, and prescription tracking. By emphasizing prevention and consistency, Preventix helps users reduce health risks, improve long-term well-being, and make informed healthcare decisions.
 
 ### 1.2 Scope
+We will develop a web application named **Preventix**, designed to help users efficiently manage their healthcare schedules and medical records. The software will include:  
+
+* **Appointment Scheduling:** Users can book, view, and manage medical appointments.  
+* **AI-Powered Appointment Suggestions:** Intelligent scheduling based on availability and medical history.  
+* **Automated Reminders:** Timely notifications for upcoming appointments and prescription renewals.  
+* **Medical History Management:** Secure storage and easy access to past medical records.  
+* **Prescription Tracking:** Users can store and manage their medication schedules.  
+* **Multi-Device Synchronization:** Seamless data access across multiple devices.  
+* **Emergency Contact Alerts:** Notifications sent to designated contacts in urgent situations.  
+* **Personalized Health Dashboard:** Displays key health metrics and upcoming appointments.  
+
+**Preventix** aims to simplify healthcare management, enhance patient adherence to medical plans, and improve health outcomes by providing a user-friendly and intelligent digital solution.  
 
 ### 1.3 Product Overview
 **1.3.1 Product Perspective**
+
+**Preventix** is a web application designed to centralize and optimize personal healthcare management. As a standalone digital health assistant, it operates independently and integrates seamlessly with modern web technologies for an intuitive user experience. The system will be developed using secure and scalable technologies, ensuring the confidentiality of user data. It will incorporate AI-driven appointment scheduling, cloud-based data storage, and automated reminders to improve healthcare adherence. By providing an intelligent, accessible, and user-friendly solution, **Preventix** will enable individuals to take proactive control of their healthcare, ensuring that medical visits, prescriptions, and health records are efficiently managed.  
 
 **1.3.2 Product Functions**
 
