@@ -12,6 +12,7 @@
 * [Requirements Prioritisation](https://github.com/Eromero1907/PREVENTIX/wiki/REQUIREMENTS-PRIORITISATION)
 * [Domain Model](https://github.com/Eromero1907/PREVENTIX/wiki/DOMAIN-MODEL)
 * [Pitch](https://github.com/Eromero1907/PREVENTIX/wiki/PITCH)
+* [High Level Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/HIGH-LEVEL-DIAGRAM)
 
 ## Weekly Reports
 * [Weekly 1](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
