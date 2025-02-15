@@ -102,6 +102,17 @@ By addressing these limitations, Preventix will ensure a reliable, secure, and u
 
 ### 1.4 Definitions
 
+| Acronym  | Definition |
+|----------|------------|
+| **AI** (Artificial Intelligence) | The simulation of human intelligence in machines, enabling tasks like learning, reasoning, and problem-solving. |
+| **PWA** (Progressive Web App) | A web application that works offline, loads quickly, and provides a native app-like experience. |
+| **UI/UX** (User Interface / User Experience) | UI focuses on the design and appearance of an application, while UX ensures a smooth and intuitive user experience. |
+| **Frontend** | The part of a website or app that users interact with, built with technologies like HTML, CSS, and JavaScript. |
+| **Backend** | The server-side of an application that handles logic, database management, and API interactions. |
+| **API** (Application Programming Interface) | A set of rules that allows different software systems to communicate with each other. |
+| **INS** (National Institute of Health) | A public institution dedicated to research, monitoring, and promoting public health policies. |
+
+
 ## 2. References  
 
 The following sources provide supporting data and insights for the development of Preventix:  
