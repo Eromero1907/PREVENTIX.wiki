@@ -3,6 +3,7 @@
 
 ## 1. Introduction
 ### 1.1 Purpose
+Preventix is a preventive healthcare management solution designed to help users stay ahead of their medical needs. Many people struggle with tracking appointments, prescriptions, and preventive check-ups, leading to missed treatments and avoidable health complications. Preventix addresses this by offering AI-powered appointment suggestions, automated reminders, and secure medical record storage, ensuring users maintain a consistent and proactive health routine. By promoting timely medical care and adherence to preventive measures, Preventix helps reduce missed appointments, improve health outcomes, and support informed decision-making.
 
 ### 1.2 Scope
 
