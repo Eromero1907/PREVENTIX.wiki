@@ -17,7 +17,7 @@
 
 ### 1.4 Definitions
 
-## 3.1 External Interface Requirements
+### 3.1 External Interface Requirements
 | Item Name                          | Purpose Description                                                 | Source of Input or Destination of Output           | Valid Range, Accuracy, and/or Tolerance | Units of Measure | Response Time | Relationships with Other Inputs/Outputs | Screen Formats/Organization | Window Formats/Organization | Data Formats | Command Formats | Confirmation Messages |
 |------------------------------------|------------------------------------------------------------------|--------------------------------------------------|-----------------------------------------|----------------|--------------|---------------------------------|-----------------------------|----------------------------|--------------|----------------|----------------------|
 | **Appointment Setting Interface**   | Allows users to schedule and manage medical appointments         | Input from user; output to system database       | Valid appointment data, correct format | Date, time     | <5 sec       | Related to appointment scheduling          | Appointment booking form     | Integrated into dashboard   | JSON        | HTTP API request | "Appointment scheduled successfully" |
@@ -30,7 +30,7 @@
 | **Prescription Interface**         | Allows users to view and manage their prescriptions              | Input from doctors, stored in system database   | Valid prescriptions, active medications | Text, dates    | <3 sec       | Related to medical records and pharmacy services | Prescription list         | Integrated into dashboard | JSON        | HTTP GET request | "Prescriptions loaded successfully" |
 
 
-## 3.3 Usability Requirements
+### 3.3 Usability Requirements
 
 | ID   | Requirement | Validation Criteria |
 |------|------------|---------------------|
@@ -40,7 +40,7 @@
 | UR04 | The system must provide clear and readable typography. | The text should be easy to read to ensure a comfortable user experience, especially for individuals with visual impairments. |
 | UR05 | The system must provide immediate feedback when a user performs an action. | Buttons, forms, and actions should provide real-time confirmation or error messages to ensure clarity. |
 
-## 3.4 Performance Requirements
+### 3.4 Performance Requirements
 
 | Code  | Requirement | Definition |
 |-------|------------|------------|
@@ -50,7 +50,7 @@
 | PR004 | Notification Delivery Time | The system shall deliver reminders and alerts (both visual and audio) within 3 seconds after being triggered. This ensures timely notifications for users. |
 | PR005 | AI Appointment Suggestions Speed | The AI-based appointment recommendation system shall generate suggestions within 2 seconds based on user preferences and availability. |
 
-## 3.5 Logical Database Requirements
+### 3.5 Logical Database Requirements
 
 | Code  | Complete Requirement | Types of Information Used | Frequency of Use | Access Capabilities | Data Entities and Relationships | Integrity Constraints |
 |-------|----------------------|--------------------------|-----------------|----------------------|--------------------------------|----------------------|
