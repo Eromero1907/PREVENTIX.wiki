@@ -219,6 +219,7 @@ Ensure that all text is easily readable by avoiding excessively small fonts and 
 Whenever a user performs an action (e.g., scheduling an appointment, updating medical history, or uploading a document), they should receive a clear confirmation message or notification, either visual or audio-based (e.g., "Appointment successfully scheduled"). Error messages must be informative and specific, such as ❌ "Error: The selected time slot is no longer available".
 
 ## 4. Video
+[Preventix Video](https://youtu.be/eJebqnTTSWU?si=wJvqVOD0-GHBEwQZ)
 
 ## 5. Project Management
 * [Weekly 1](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
