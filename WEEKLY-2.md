@@ -1,20 +1,32 @@
 # Esteban Romero
-## ¿Qué hice la semana pasada?
-La semana pasada organizamos y priorizamos las funcionalidades de Preventix en categorías (Must, Should, Could). Además, utilizamos un nuevo formato para definir los requisitos funcionales del MVP, asegurando claridad en su estructura y especificaciones. También revisamos cómo verificar que dichos requisitos estén funcionando correctamente, estableciendo criterios de validación para cada uno. Finalmente, realizamos una corrección en el domain model para mejorar la representación de las relaciones entre entidades.
 
-## ¿Qué voy a hacer esta semana?
-Esta semana ajustaré algunos requisitos funcionales si es necesario y trabajaré en el diseño de la base de datos para que esté alineada con el domain model. Además, me enfocaré en la planificación de la implementación de funcionalidades clave del MVP. También se dará inicio a la implementación de los requisitos funcionales y a la creación de la Progressive Web App (PWA) de Preventix.
+## What did I do last week?
 
-## ¿Hay algún obstáculo en el camino?
-Por ahora, no hay obstáculos críticos identificados. Sin embargo, podrían surgir desafíos relacionados con la implementación de la IA para las sugerencias de citas y la gestión de la seguridad de los datos, aspectos que requerirán especial atención durante el desarrollo.
+Last week we organized and prioritized Preventix's functionalities into categories (Must, Should, Could). In addition, we use a new format to define the functional requirements of the MVP, ensuring clarity in its structure and specifications. We also review how to verify that these requirements are working correctly, establishing validation criteria for each one. Finally, we made a correction in the domain model to improve the representation of the relationships between entities.
+
+## What am I going to do this week?
+
+This week I'll adjust some functional requirements if needed and work on designing the database to be aligned with the domain model. In addition, I will focus on planning the implementation of key MVP functionalities. The implementation of the functional requirements and the creation of the Progressive Web App (PWA) of Preventix will also begin.
+Are there any obstacles in the way?
+For now, there are no critical obstacles identified. However, challenges related to the implementation of AI for appointment suggestions and data security management could arise, aspects that will require special attention during development.
+
+## Are there any obstacles in the way?
+
+For now, there are no critical obstacles identified. However, challenges related to the implementation of AI for appointment suggestions and data security management could arise, aspects that will require special attention during development.
 
 # Nicolás Saldarriaga
-## ¿Qué hice la semana pasada?
-La semana pasada se plantearon y organizaron las funcionalidades de la página Preventix en las categorias de MoSCoW (Must, Should, Could). También se utilizó un nuevo formato para definir los requisitos funcionales para el PMV, dándole claridad a su estructura y también sus especificaciones. Luego se revisó la forma de validar estos requisitos, estableciendo una prueba de validación para cada uno de ellos. Por último se sigue corrigiendo el modelo de dominio para mejorar el planteamiento de la relación entre entidades.
 
-## ¿Qué voy a hacer esta semana?
-Esta semana me enfocare en empezar a investigar acerca del manejo de Django con las PWAs. luego se empezará a mirar como se va creando la vista de la pagina principal de esta PWA, Preventix (o web de momento). Tambien, se comenzará la implementación de los requisitos funcionales, a medida que se puedan ir dando.
+## What did I do last week?
 
-## ¿Hay algún obstáculo en el camino?
-Por el momento no se perciben fuertes obstaculos debido a que no se está revisando funcionalidades de la web, pero se podrán notar desde que se empiece a descubrir el manejo de PWAs con Django.
- 
+Last week, the functionalities of the Preventix page were planned and organized in the categories of MoSCoW (Must, Should, Could). A new format was also used to define the functional requirements for the MVP, giving clarity to its structure and also its specifications. The way to validate these requirements was then reviewed, establishing a validation test for each of them. Finally, the domain model continues to be corrected to improve the approach to the relationship between entities.
+
+## What am I going to do this week?
+
+This week I will focus on starting to investigate about Django's handling of PWAs. then you will start to look at how the view of the main page of this PWA, Preventix (or website at the moment) is created. Also, the implementation of the functional requirements will begin, as they may be given.
+Are there any obstacles in the way?
+At the moment there are no strong obstacles due to the fact that the functionalities of the website are not being reviewed, but they will be noticeable since the management of PWAs with Django begins to be discovered.
+
+## Are there any obstacles in the way?
+
+At the moment there are no strong obstacles due to the fact that the functionalities of the website are not being reviewed, but they will be noticeable since the management of PWAs with Django begins to be discovered.
+
