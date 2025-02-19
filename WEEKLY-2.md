@@ -7,8 +7,6 @@ Last week we organized and prioritized Preventix's functionalities into categori
 ## What am I going to do this week?
 
 This week I'll adjust some functional requirements if needed and work on designing the database to be aligned with the domain model. In addition, I will focus on planning the implementation of key MVP functionalities. The implementation of the functional requirements and the creation of the Progressive Web App (PWA) of Preventix will also begin.
-Are there any obstacles in the way?
-For now, there are no critical obstacles identified. However, challenges related to the implementation of AI for appointment suggestions and data security management could arise, aspects that will require special attention during development.
 
 ## Are there any obstacles in the way?
 
@@ -23,8 +21,6 @@ Last week, the functionalities of the Preventix page were planned and organized 
 ## What am I going to do this week?
 
 This week I will focus on starting to investigate about Django's handling of PWAs. then you will start to look at how the view of the main page of this PWA, Preventix (or website at the moment) is created. Also, the implementation of the functional requirements will begin, as they may be given.
-Are there any obstacles in the way?
-At the moment there are no strong obstacles due to the fact that the functionalities of the website are not being reviewed, but they will be noticeable since the management of PWAs with Django begins to be discovered.
 
 ## Are there any obstacles in the way?
 
