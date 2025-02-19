@@ -1,20 +1,14 @@
-# Esteban Romero
-## ¿Qué hicimos la semana pasada?
-La semana pasada trabajamos en mejorar el sistema de autenticación de Preventix. Solucionamos problemas relacionados con el login y el registro, especialmente con la validación de correos y números de teléfono duplicados. Simplificamos el proceso de inicio de sesión para que solo se pueda hacer con correo electrónico y agregamos funciones para eliminar usuarios por correo o número desde el backend. Además, configuramos el repositorio en GitHub, migrando de la rama master a main, y resolvimos errores relacionados con el push. También ajustamos el login.html para que la validación dependa únicamente del backend.
-
-## ¿Qué vamos a hacer a continuación?
-Vamos a enfocarnos en mejorar la gestión de usuarios, asegurándonos de que el registro y el login funcionen sin errores. Consideraremos agregar una función de recuperación de contraseñas. Además, trabajaremos en el dashboard para mostrar información relevante después del inicio de sesión y optimizaremos el repositorio de GitHub.
-
-## ¿Qué dificultades hubo esta semana?
-Tuvimos problemas con el login, ya que las credenciales correctas no funcionaban debido a errores en la configuración del backend. También enfrentamos dificultades al importar modelos en la terminal de Python y conflictos al hacer push en GitHub por la falta de sincronización entre ramas, lo que nos llevó a resolver conflictos y ajustar configuraciones para mantenerlo estable.
-
-# Nicolás Saldarriaga
-
-## ¿Qué hicimos la semana pasada?
-La semana pasada estuvimos mejorando el sistema de autenticación de Preventix. Nos enfocamos en solucionar problemas con el login y el registro, especialmente con la validación de correos y números de teléfono duplicados. También hicimos que el inicio de sesión solo se pueda hacer con correo electrónico y añadimos opciones para eliminar usuarios desde el backend, ya sea por correo o número. Además, organizamos el repositorio en GitHub, cambiando de la rama master a main y resolviendo algunos errores con el push. Por último, ajustamos el login.html para que la validación dependa completamente del backend.
-
-## ¿Qué vamos a hacer a continuación?
-El siguiente paso es mejorar la gestión de usuarios, asegurándonos de que el registro y el inicio de sesión funcionen sin problemas. También estamos considerando agregar una opción para recuperar contraseñas. Además, vamos a empezar a trabajar en el dashboard, para que después de iniciar sesión se muestre información relevante. Y, por supuesto, seguiremos optimizando el repositorio en GitHub.
-
-## ¿Qué dificultades hubo esta semana?
-Tuvimos algunos problemas con el login porque, aunque las credenciales eran correctas, no funcionaban debido a errores en la configuración del backend. También nos encontramos con dificultades al intentar importar modelos en la terminal de Python, y al hacer push en GitHub tuvimos conflictos por falta de sincronización entre ramas. Esto nos obligó a resolver conflictos y ajustar algunas configuraciones para mantener todo en orden.
+Esteban Romero
+What did I do last week?
+Last week we organized and prioritized Preventix's functionalities into categories (Must, Should, Could). In addition, we use a new format to define the functional requirements of the MVP, ensuring clarity in its structure and specifications. We also review how to verify that these requirements are working correctly, establishing validation criteria for each one. Finally, we made a correction in the domain model to improve the representation of the relationships between entities.
+What am I going to do this week?
+This week I'll adjust some functional requirements if needed and work on designing the database to be aligned with the domain model. In addition, I will focus on planning the implementation of key MVP functionalities. The implementation of the functional requirements and the creation of the Progressive Web App (PWA) of Preventix will also begin.
+Are there any obstacles in the way?
+For now, there are no critical obstacles identified. However, challenges related to the implementation of AI for appointment suggestions and data security management could arise, aspects that will require special attention during development.
+Nicolás Saldarriaga
+What did I do last week?
+Last week, the functionalities of the Preventix page were planned and organized in the categories of MoSCoW (Must, Should, Could). A new format was also used to define the functional requirements for the MVP, giving clarity to its structure and also its specifications. The way to validate these requirements was then reviewed, establishing a validation test for each of them. Finally, the domain model continues to be corrected to improve the approach to the relationship between entities.
+What am I going to do this week?
+This week I will focus on starting to investigate about Django's handling of PWAs. then you will start to look at how the view of the main page of this PWA, Preventix (or website at the moment) is created. Also, the implementation of the functional requirements will begin, as they may be given.
+Are there any obstacles in the way?
+At the moment there are no strong obstacles due to the fact that the functionalities of the website are not being reviewed, but they will be noticeable since the management of PWAs with Django begins to be discovered.
