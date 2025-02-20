@@ -88,3 +88,27 @@ The Preventix system could provide the ability to reschedule appointments with e
 6. **Family Member Appointment Management Requirement**
 The Preventix system could provide the ability to book, view, and modify appointments for multiple family members under a single account. This functionality could be enabled if and only if family relationships are verified. The family member appointment management process will be considered successful when users can efficiently manage multiple appointments without data conflicts.
 
+# Functional Requirements (FR)
+
+- **(FR01)** The Preventix system shall provide secure user authentication, allowing registration with encrypted credentials.
+- **(FR02)** The Preventix system shall provide secure user authentication, allowing login with encrypted credentials.
+- **(FR03)** The system shall allow users to schedule, modify, and cancel medical appointments.
+- **(FR04)** The system shall allow users to view and manage scheduled appointments from a centralized dashboard.
+- **(FR05)** The system shall securely store and display users' medical history, including past appointments, diagnoses, and treatments.
+- **(FR06)** The system shall allow users to manage their personal information (name, contact details, emergency contacts).
+- **(FR07)** The system shall allow users to update their notification and privacy settings.
+- **(FR08)** The Preventix system shall provide the ability to upload and securely store medical documents. This functionality shall be enabled if and only if the file format and size meet system requirements.
+- **(FR09)** The Preventix system should provide the ability to sync data seamlessly across devices. This functionality should be enabled if and only if the user is logged into the same account on each device.
+- **(FR10)** The Preventix system should provide the ability to store, view, and track prescriptions. This functionality should be enabled if and only if the user uploads valid prescription information.
+- **(FR11)** The Preventix system should provide the ability to alert designated emergency contacts. This functionality should be enabled if and only if emergency contacts are pre-registered by the user.
+- **(FR12)** The Preventix system should provide a personalized health dashboard displaying key health metrics and appointment summaries. This functionality should be enabled if and only if the user has provided relevant health data.
+- **(FR13)** The Preventix system should provide audio notifications for upcoming appointments and health alerts. This functionality should be enabled if and only if the user activates the audio notification setting.
+- **(FR14)** The system should provide AI-based appointment suggestions based on availability and patient history.
+- **(FR15)** The system should send automatic notifications for upcoming appointments.
+- **(FR16)** The Preventix system could provide a search feature to locate healthcare professionals based on specialty, location, and availability.
+- **(FR17)** The Preventix system could provide a symptom tracker to log and analyze health data over time.
+- **(FR18)** The Preventix system could provide medical alerts based on personal health data and risk factors.
+- **(FR19)** The Preventix system could provide personalized health tips and preventive recommendations based on users' medical history and lifestyle.
+- **(FR20)** The Preventix system could provide the ability to reschedule appointments with ease.
+- **(FR21)** The Preventix system could provide the ability to book, view, and modify appointments for multiple family members under a single account.
+
