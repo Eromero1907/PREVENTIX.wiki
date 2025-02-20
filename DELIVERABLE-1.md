@@ -150,26 +150,28 @@ These references collectively underscore the critical need for a platform like P
 
 ### **3.2 Functional Requirements**
 
-- (FR01) If the user registers or logs into the system, then Preventix shall provide the user with the ability to securely authenticate using encrypted credentials.
-- (FR02) If the user wants to schedule, modify, or cancel a medical appointment, then Preventix shall provide the user with the ability to manage appointments accordingly.
-- (FR03) If the user accesses the centralized dashboard, then Preventix shall provide the user with the ability to view and manage scheduled appointments.
-- (FR04) If the user wishes to access their medical history, then Preventix shall provide the user with the ability to securely store and display past appointments, diagnoses, and treatments.
-- (FR05) If the user needs to update personal information, then Preventix shall provide the user with the ability to manage their name, contact details, and emergency contacts.
-- (FR06) If the user wants to configure notifications and privacy settings, then Preventix shall provide the user with the ability to update these settings.
-- (FR07) If the user uploads medical documents that meet system requirements for format and size, then Preventix shall provide the user with the ability to store them securely.
-- (FR08) If the user logs into the same account on multiple devices, then Preventix should provide the user with the ability to sync data seamlessly across devices.
-- (FR09) If the user uploads valid prescription information, then Preventix should provide the user with the ability to store, view, and track prescriptions.
-- (FR10) If the user pre-registers emergency contacts, then Preventix should provide the user with the ability to alert designated emergency contacts.
-- (FR11) If the user provides relevant health data, then Preventix should provide the user with the ability to access a personalized health dashboard displaying key health metrics and appointment summaries.
-- (FR12) If the user activates the audio notification setting, then Preventix should provide the user with the ability to receive audio notifications for upcoming appointments and health alerts.
-- (FR13) If the user requires appointment recommendations, then Preventix should provide the user with the ability to receive AI-based suggestions based on availability and patient history.
-- (FR14) If the user has an upcoming appointment, then Preventix should provide the user with the ability to receive automatic notifications as reminders.
-- (FR15) If the user searches for healthcare professionals based on specialty, location, or availability, then Preventix could provide the user with the ability to find relevant professionals.
-- (FR16) If the user logs health symptoms over time, then Preventix could provide the user with the ability to track and analyze symptom data.
-- (FR17) If the user provides personal health data and risk factors, then Preventix could provide the user with the ability to receive medical alerts based on these factors.
-- (FR18) If the user shares medical history and lifestyle information, then Preventix could provide the user with the ability to receive personalized health tips and preventive recommendations.
-- (FR19) If the user wants to reschedule an appointment, then Preventix could provide the user with the ability to do so easily.
-- (FR20) If the user manages appointments for multiple family members under a single account, then Preventix could provide the user with the ability to book, view, and modify appointments accordingly.
+- (FR01) If the user registers in the system, then Preventix shall provide the user with the ability to securely create an account with encrypted credentials.
+- (FR02) If the user logs into the system, then Preventix shall provide the user with the ability to authenticate securely using encrypted credentials.
+- (FR03) If the user wants to schedule, modify, or cancel a medical appointment, then Preventix shall provide the user with the ability to manage appointments accordingly.
+- (FR04) If the user accesses the centralized dashboard, then Preventix shall provide the user with the ability to view and manage scheduled appointments.
+- (FR05) If the user wishes to access their medical history, then Preventix shall provide the user with the ability to securely store and display past appointments, diagnoses, and treatments.
+- (FR06) If the user needs to update personal information, then Preventix shall provide the user with the ability to manage their name, contact details, and emergency contacts.
+- (FR07) If the user wants to configure notifications and privacy settings, then Preventix shall provide the user with the ability to update these settings.
+- (FR08) If the user uploads medical documents that meet system requirements for format and size, then Preventix shall provide the user with the ability to store them securely.
+- (FR09) If the user logs into the same account on multiple devices, then Preventix should provide the user with the ability to sync data seamlessly across devices.
+- (FR10) If the user uploads valid prescription information, then Preventix should provide the user with the ability to store, view, and track prescriptions.
+- (FR11) If the user pre-registers emergency contacts, then Preventix should provide the user with the ability to alert designated emergency contacts.
+- (FR12) If the user provides relevant health data, then Preventix should provide the user with the ability to access a personalized health dashboard displaying key health metrics and appointment summaries.
+- (FR13) If the user activates the audio notification setting, then Preventix should provide the user with the ability to receive audio notifications for upcoming appointments and health alerts.
+- (FR14) If the user requires appointment recommendations, then Preventix should provide the user with the ability to receive AI-based suggestions based on availability and patient history.
+- (FR15) If the user has an upcoming appointment, then Preventix should provide the user with the ability to receive automatic notifications as reminders.
+- (FR16) If the user searches for healthcare professionals based on specialty, location, or availability, then Preventix could provide the user with the ability to find relevant professionals.
+- (FR17) If the user logs health symptoms over time, then Preventix could provide the user with the ability to track and analyze symptom data.
+- (FR18) If the user provides personal health data and risk factors, then Preventix could provide the user with the ability to receive medical alerts based on these factors.
+- (FR19) If the user shares medical history and lifestyle information, then Preventix could provide the user with the ability to receive personalized health tips and preventive recommendations.
+- (FR20) If the user wants to reschedule an appointment, then Preventix could provide the user with the ability to do so easily.
+- (FR21) If the user manages appointments for multiple family members under a single account, then Preventix could provide the user with the ability to book, view, and modify appointments accordingly.
+
   
 
 ### 3.3 Usability Requirements
