@@ -18,6 +18,7 @@
 * [Weekly 1](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
 * [Weekly 2](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-2)
 * [Weekly 3](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-3)
+* [Weekly 4](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-4)
 
 ## Deliverables
 * [Deliverable 1](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1)
