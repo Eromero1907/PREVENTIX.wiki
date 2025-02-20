@@ -100,7 +100,7 @@ The Preventix system could provide the ability to book, view, and modify appoint
 - **(FR08(E))** The Preventix system shall provide the ability to upload and securely store medical documents. This functionality shall be enabled if and only if the file format and size meet system requirements. (SPRINT 1)
 - **(FR09(N))** The Preventix system should provide the ability to sync data seamlessly across devices. This functionality should be enabled if and only if the user is logged into the same account on each device.
 - **(FR10(E))** The Preventix system should provide the ability to store, view, and track prescriptions. This functionality should be enabled if and only if the user uploads valid prescription information.
-- **(FR11)** The Preventix system should provide the ability to alert designated emergency contacts. This functionality should be enabled if and only if emergency contacts are pre-registered by the user.
+- **(FR11(N))** The Preventix system should provide the ability to alert designated emergency contacts. This functionality should be enabled if and only if emergency contacts are pre-registered by the user.
 - **(FR12(N))** The Preventix system should provide a personalized health dashboard displaying key health metrics and appointment summaries. This functionality should be enabled if and only if the user has provided relevant health data.
 - **(FR13(E))** The Preventix system should provide audio notifications for upcoming appointments and health alerts. This functionality should be enabled if and only if the user activates the audio notification setting.
 - **(FR14(N))** The system should provide AI-based appointment suggestions based on availability and patient history.
