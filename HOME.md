@@ -15,10 +15,10 @@
 * [High Level Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/HIGH-LEVEL-DIAGRAM)
 
 ## Weekly Reports
-* [Weekly 1](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
-* [Weekly 2](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-2)
-* [Weekly 3](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-3)
-* [Weekly 4](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-4)
+* [Weekly 1 - 29/01/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
+* [Weekly 2 - 05/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-2)
+* [Weekly 3 - 12/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-3)
+* [Weekly 4 - 19/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-4)
 
 ## Deliverables
 * [Deliverable 1](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1)
