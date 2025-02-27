@@ -19,6 +19,7 @@
 * [Weekly 2 - 05/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-2)
 * [Weekly 3 - 12/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-3)
 * [Weekly 4 - 19/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-4)
+* [Weekly 5 - 27/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-5)
 
 ## Deliverables
 * [Deliverable 1](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1)
