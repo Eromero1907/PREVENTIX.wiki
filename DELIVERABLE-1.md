@@ -225,7 +225,7 @@ Whenever a user performs an action (e.g., scheduling an appointment, updating me
 [Preventix Video](https://youtu.be/eJebqnTTSWU?si=wJvqVOD0-GHBEwQZ)
 
 ## 5. Project Management
-* [Weekly 1](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
-* [Weekly 2](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-2)
-* [Weekly 3](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-3)
+* [Weekly 1 - 29/01/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
+* [Weekly 2 - 05/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-2)
+* [Weekly 3 - 12/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-3)
 * [Retrospective 1](https://github.com/Eromero1907/PREVENTIX/wiki/RETROSPECTIVE-1)
