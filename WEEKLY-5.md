@@ -1,7 +1,7 @@
 # Esteban Romero
 
 ## What did we do this week?  
-We focused on optimizing the navigation flow within the platform. Improvements were made to the navigation bar, ensuring that the most frequently used buttons, such as access to appointments and medical history, are more visible and accessible to users. We also worked on the code structure to improve maintainability and facilitate future updates. Additionally, tests were conducted on different devices to ensure a consistent user experience.  
+We focused on optimizing the navigation flow within the platform. Improvements were made to the navigation bar, ensuring that the most frequently used buttons, such as access to appointments and medical history, are more visible and accessible to users. We also worked on the code structure to improve maintainability and facilitate future updates. Additionally, tests were conducted on different devices to ensure a consistent user experience. We also defined which functionalities are going to be developed during sprint 2 and added them to the backlog.
 
 ## What problems did we have?  
 One of the main challenges was balancing an intuitive interface while maintaining a clean design without cluttering the screen with too many elements. During the process, we also noticed that some Bootstrap styles were not applying correctly in certain views, requiring manual CSS adjustments. Finally, we had to make tweaks to the authentication system to fix minor errors affecting redirection after login.  
