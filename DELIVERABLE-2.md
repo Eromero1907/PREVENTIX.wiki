@@ -20,9 +20,9 @@
 [Video]()
 ## 5. Project Management
 * [Weekly 4 - 19/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-4)
-* [Weekly 5 - 26/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-5)
-* [Weekly 6 - 04/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-6)
-* [Weekly 7 - 13/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-7)
+* [Weekly 5 - 27/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-5)
+* [Weekly 6 - 03/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-6)
+* [Weekly 7 - 11/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-7)
 
 
 
