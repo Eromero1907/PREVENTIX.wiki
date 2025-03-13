@@ -1,2 +1,5 @@
-[el 1](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2#1)
-# 1. 
+1. Architecture & Data
+2. 
+3.
+4.
+5.
