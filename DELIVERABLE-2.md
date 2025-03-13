@@ -24,7 +24,7 @@
 * [Weekly 5 - 27/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-5)
 * [Weekly 6 - 03/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-6)
 * [Weekly 7 - 11/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-7)
-* [Retrospective 2]()
+* [Retrospective 2](https://github.com/Eromero1907/PREVENTIX/wiki/RETROSPECTIVE-2)
 
 
 
