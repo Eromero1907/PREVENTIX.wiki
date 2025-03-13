@@ -16,6 +16,7 @@
 ![image](https://github.com/user-attachments/assets/2de3c5c8-8b9d-4e4d-a38a-a5077f0c58ae)
 ## 2. Mockups
 ## 3. Repository
+[Preventix Repository](https://github.com/Eromero1907/PREVENTIX/)
 ## 4. Video
 [Video]()
 ## 5. Project Management
@@ -23,6 +24,7 @@
 * [Weekly 5 - 27/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-5)
 * [Weekly 6 - 03/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-6)
 * [Weekly 7 - 11/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-7)
+* [Retrospective 2]()
 
 
 
