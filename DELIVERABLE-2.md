@@ -17,8 +17,12 @@
 ## 2. Mockups
 ## 3. Repository
 ## 4. Video
+[Video]()
 ## 5. Project Management
-
+[Weekly 4]()
+[Weekly 5]()
+[Weekly 6]()
+[Weekly 7]()
 
 
 
