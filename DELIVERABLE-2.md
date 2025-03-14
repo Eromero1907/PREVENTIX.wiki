@@ -13,7 +13,7 @@
 ### 1.1 Deployment Diagram
 ### 1.2 Component Diagram
 ### 1.3 Data Diagram
-![image](https://github.com/user-attachments/assets/2de3c5c8-8b9d-4e4d-a38a-a5077f0c58ae)
+![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
 ## 2. Mockups
 ## 3. Repository
 [Preventix Repository](https://github.com/Eromero1907/PREVENTIX/)
