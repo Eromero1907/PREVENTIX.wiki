@@ -25,3 +25,4 @@
 
 ## Deliverables
 * [Deliverable 1](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1)
+* [Deliverable 2](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2)
