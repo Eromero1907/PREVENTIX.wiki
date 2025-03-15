@@ -1,0 +1,1 @@
+![image](C:\Users\nicol\Downloads\CompDiagram.drawio.png)
