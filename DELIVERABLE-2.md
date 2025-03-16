@@ -10,6 +10,7 @@
 5. [Project Management](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#5-project-management)  
 
 ## 1. Architecture & Data
+![image](https://github.com/user-attachments/assets/cf326e07-92d7-41e3-960d-e95895a881c0)
 ### 1.1 Deployment Diagram
 ![image](https://github.com/user-attachments/assets/cacd1a82-8119-4a4c-8c08-5e958e1b6fea)
 ### 1.2 Component Diagram
