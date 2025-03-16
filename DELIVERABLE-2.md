@@ -4,7 +4,7 @@
    1.1 [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#11-deployment-diagram)  
    1.2 [Component Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#12-component-diagram)  
    1.3 [Data Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#13-data-diagram)
-2. [Mockups](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#2-mockups)
+2. [Mockup](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#2-mockups)
 3. [Repository](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#3-repository)
 4. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#4-video)  
 5. [Project Management](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#5-project-management)  
@@ -14,7 +14,7 @@
 ### 1.2 Component Diagram
 ### 1.3 Data Diagram
 ![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
-## 2. Mockups
+## 2. Mockup
 ## 3. Repository
 [Preventix Repository](https://github.com/Eromero1907/PREVENTIX/)
 ## 4. Video
