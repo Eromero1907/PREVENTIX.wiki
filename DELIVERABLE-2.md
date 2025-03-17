@@ -18,14 +18,14 @@
 ![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
 ## 2. Mockup
 ### FR19: Appointment Modification
-![image](https://github.com/user-attachments/assets/9d065b9e-24ff-49ae-8006-26a61f429f5f)
-![image](https://github.com/user-attachments/assets/93f49c30-06c4-48de-949a-ff6dc287a738)
-![image](https://github.com/user-attachments/assets/dc853f54-12fd-47b7-a252-7de0d4a37e6a)
+![image](https://github.com/user-attachments/assets/e096ed24-17ef-4a48-beaa-86b03e2e6763)
+![image](https://github.com/user-attachments/assets/751029f4-1b47-45fe-9617-ebdc1bda2c8f)
+![image](https://github.com/user-attachments/assets/2273549c-d7be-40bb-bc5a-9d27efd942af)
 ### FR11: Document Upload
-![image](https://github.com/user-attachments/assets/883cff65-571b-4f97-9da8-172a28815698)
-![image](https://github.com/user-attachments/assets/45ccb742-5797-4712-a78a-bbecae5bc668)
-![image](https://github.com/user-attachments/assets/42aae3e0-3c33-4f8a-bd7e-889f430d9e8d)
-![image](https://github.com/user-attachments/assets/a7397960-8984-4ba5-8dc9-94d1a9a8306e)
+![image](https://github.com/user-attachments/assets/5aba8430-1555-4961-b6a1-4c222425801d)
+![image](https://github.com/user-attachments/assets/514a2b26-76bb-4480-b352-0e27d26862c3)
+![image](https://github.com/user-attachments/assets/d648c019-d08b-431d-a6b3-0f870b17e357)
+![image](https://github.com/user-attachments/assets/c1737b03-ddb8-4099-8152-5fa29c1eb121)
 ### FR10: Prescription Creation
 ![image](https://github.com/user-attachments/assets/a2d1282e-ef1e-4dee-af11-9e990d35f3e4)
 ![image](https://github.com/user-attachments/assets/90013678-4368-46dc-b0ee-99101d14773a)
