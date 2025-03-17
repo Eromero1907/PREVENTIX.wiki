@@ -35,7 +35,7 @@
 ![image](https://github.com/user-attachments/assets/01bd65eb-9473-46f4-aed8-1a50cd5245ce)
 ### FR26: Prescription Visualization
 ![image](https://github.com/user-attachments/assets/fd92eb6d-d668-4242-8c25-a716483235d5)
-### FR27: Prescription Deletiom
+### FR27: Prescription Deletion
 ![image](https://github.com/user-attachments/assets/a98d1de4-e94c-4a72-bbab-e70f3f158123)
 ![image](https://github.com/user-attachments/assets/6ef1d783-1265-4c82-a5ad-e0c8cb46527a)
 
