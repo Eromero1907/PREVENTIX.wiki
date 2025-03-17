@@ -17,6 +17,7 @@
 ### 1.3 Data Diagram
 ![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
 ## 2. Mockup
+[Mockup](https://www.canva.com/design/DAGh8cxLy3U/oX7HBZeMKxavchrn13JtjQ/edit?utm_content=DAGh8cxLy3U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ## 3. Repository
 [Preventix Repository](https://github.com/Eromero1907/PREVENTIX/)
 ## 4. Video
