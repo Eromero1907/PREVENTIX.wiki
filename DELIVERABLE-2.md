@@ -32,11 +32,11 @@
 ### FR24: Prescription Storage
 ![image](https://github.com/user-attachments/assets/d4390200-82fb-406a-b316-7586ab9fc25c)
 ### FR25: Prescription Edition
-![image](https://github.com/user-attachments/assets/01bd65eb-9473-46f4-aed8-1a50cd5245ce)
+![image](https://github.com/user-attachments/assets/2ca5f7c1-32e4-4156-aa5e-99d1fb7b09bf)
 ### FR26: Prescription Visualization
 ![image](https://github.com/user-attachments/assets/fd92eb6d-d668-4242-8c25-a716483235d5)
 ### FR27: Prescription Deletion
-![image](https://github.com/user-attachments/assets/a98d1de4-e94c-4a72-bbab-e70f3f158123)
+![image](https://github.com/user-attachments/assets/78208af6-f9db-41c2-ad19-2ca54f2f89d8)
 ![image](https://github.com/user-attachments/assets/6ef1d783-1265-4c82-a5ad-e0c8cb46527a)
 
 [Mockup](https://www.canva.com/design/DAGh8cxLy3U/oX7HBZeMKxavchrn13JtjQ/edit?utm_content=DAGh8cxLy3U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
