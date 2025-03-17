@@ -17,6 +17,16 @@
 ### 1.3 Data Diagram
 ![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
 ## 2. Mockup
+### FR19: Appointment Modification
+![image](https://github.com/user-attachments/assets/9d065b9e-24ff-49ae-8006-26a61f429f5f)
+![image](https://github.com/user-attachments/assets/93f49c30-06c4-48de-949a-ff6dc287a738)
+![image](https://github.com/user-attachments/assets/dc853f54-12fd-47b7-a252-7de0d4a37e6a)
+### FR11: Document Upload
+![image](https://github.com/user-attachments/assets/883cff65-571b-4f97-9da8-172a28815698)
+![image](https://github.com/user-attachments/assets/45ccb742-5797-4712-a78a-bbecae5bc668)
+![image](https://github.com/user-attachments/assets/42aae3e0-3c33-4f8a-bd7e-889f430d9e8d)
+![image](https://github.com/user-attachments/assets/a7397960-8984-4ba5-8dc9-94d1a9a8306e)
+
 [Mockup](https://www.canva.com/design/DAGh8cxLy3U/oX7HBZeMKxavchrn13JtjQ/edit?utm_content=DAGh8cxLy3U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ## 3. Repository
 [Preventix Repository](https://github.com/Eromero1907/PREVENTIX/)
