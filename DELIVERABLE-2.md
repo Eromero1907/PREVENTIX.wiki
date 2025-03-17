@@ -28,9 +28,10 @@
 ![image](https://github.com/user-attachments/assets/a7397960-8984-4ba5-8dc9-94d1a9a8306e)
 ### FR10: Prescription Creation
 ![image](https://github.com/user-attachments/assets/a2d1282e-ef1e-4dee-af11-9e990d35f3e4)
-![image](https://github.com/user-attachments/assets/ef401974-b358-4561-b070-9bc84bc471fc)
-### FR11: Prescription Storage
-
+![image](https://github.com/user-attachments/assets/90013678-4368-46dc-b0ee-99101d14773a)
+### FR: Prescription Storage
+![image](https://github.com/user-attachments/assets/d4390200-82fb-406a-b316-7586ab9fc25c)
+### FR
 
 [Mockup](https://www.canva.com/design/DAGh8cxLy3U/oX7HBZeMKxavchrn13JtjQ/edit?utm_content=DAGh8cxLy3U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ## 3. Repository
