@@ -23,6 +23,10 @@
 * [Weekly 6 - 03/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-6)
 * [Weekly 7 - 11/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-7)
 
+## Retrospectives
+* [Retrospective 1](https://github.com/Eromero1907/PREVENTIX/wiki/RETROSPECTIVE-1)
+* [Retrospective 2](https://github.com/Eromero1907/PREVENTIX/wiki/RETROSPECTIVE-2)
+
 ## Deliverables
 * [Deliverable 1](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-1)
 * [Deliverable 2](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2)
