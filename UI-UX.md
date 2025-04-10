@@ -1,3 +1,52 @@
+# Preventix – Visual Identity
+
+The brand is called **Preventix**.
+
+---
+
+## Slogan
+
+> **"Connected health. Conscious prevention."**
+
+This message reflects three core values:
+- Modern technology (*connected health*)
+- Professional and proactive mindset (*prevention*)
+- Human-centered and responsible care (*conscious*)
+
+---
+
+## Color Palette
+
+| Color              | Recommended Use               | HEX Code     |
+|--------------------|-------------------------------|--------------|
+| Deep Blue          | Text, logo, accents           | `#1E2A38`     |
+| Soft Mint Green    | Buttons, icons, UI elements   | `#63C7B2`     |
+| Light Sky Blue     | Backgrounds, info cards       | `#D4EFF2`     |
+| White              | Main background               | `#FFFFFF`     |
+| Soft Gray          | Borders, shadows, secondary text | `#B0BFCB` |
+
+### Why this palette?
+
+- Blues and greens convey trust, health, technology, and cleanliness.
+- Soft contrast is ideal for intuitive and accessible interfaces.
+- Modern, fresh tones align with a digital healthcare product.
+
+---
+
+## Typography
+
+### Primary: `Poppins` (Sans-serif)
+- Usage: Titles, buttons, navigation
+- Style: Modern, readable, professional yet friendly
+
+### Secondary (optional): `Roboto` or `Open Sans`
+- Usage: Body text, descriptions
+- Style: Neutral, clean, and highly readable on screens
+
+> This combination ensures clarity in communication and a consistent visual language across web and mobile interfaces.
+
+---
+
 | Usability Principle                          | Rating (1 to 5) |
 |----------------------------------------------|----------------|
 | 1) Visibility of system status              |        2        |
