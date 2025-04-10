@@ -13,6 +13,7 @@
 * [Domain Model](https://github.com/Eromero1907/PREVENTIX/wiki/DOMAIN-MODEL)
 * [Pitch](https://github.com/Eromero1907/PREVENTIX/wiki/PITCH)
 * [High Level Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/HIGH-LEVEL-DIAGRAM)
+* [UI/UX](https://github.com/Eromero1907/PREVENTIX/wiki/UI-UX)
 
 ## Weekly Reports
 * [Weekly 1 - 29/01/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
