@@ -15,6 +15,8 @@
 * [High Level Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/HIGH-LEVEL-DIAGRAM)
 * [UI/UX](https://github.com/Eromero1907/PREVENTIX/wiki/UI-UX)
 * [Component Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/COMPONENT-DIAGRAM)
+* [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DEPLOYMENT-DIAGRAM)
+* [Data Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DATA-DIAGRAM)
 
 ## Weekly Reports
 * [Weekly 1 - 29/01/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-1)
