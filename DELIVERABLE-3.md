@@ -1,4 +1,4 @@
-# Deliverable 2: Solution design + Functionality preview
+# Deliverable 3: Solution design + Functionality preview
 ## Table of Contents
 1. [Architecture & Data](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#1-architecture--data)  
    1.1 [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#11-deployment-diagram)  
