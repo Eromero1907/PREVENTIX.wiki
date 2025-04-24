@@ -17,13 +17,26 @@ This message reflects three core values:
 
 ## Color Palette
 
-| Color              | Recommended Use               | HEX Code     |
-|--------------------|-------------------------------|--------------|
-| Deep Blue          | Text, logo, accents           | `#1E2A38`     |
-| Soft Mint Green    | Buttons, icons, UI elements   | `#63C7B2`     |
-| Light Sky Blue     | Backgrounds, info cards       | `#D4EFF2`     |
-| White              | Main background               | `#FFFFFF`     |
-| Soft Gray          | Borders, shadows, secondary text | `#B0BFCB` |
+### 🎨 Color Palette - Preventix
+
+| Color / Usage                                 | HEX / RGBA Code               | Preview | Notes |
+|-----------------------------------------------|-------------------------------|---------|-------|
+| **Primary Blue**                  | `#2e86de`                     | <span style="display:inline-block;width:20px;height:20px;background:#2e86de;border-radius:4px;"></span> | Main branding color, used in headers and titles. |
+| **Light Teal (Register button)**              | `#38ada9`                     | <span style="display:inline-block;width:20px;height:20px;background:#38ada9;border-radius:4px;"></span> | CTA button (Register), gives a friendly, fresh tone. |
+| **Dark Teal (Register button hover)**         | `#079992`                     | <span style="display:inline-block;width:20px;height:20px;background:#079992;border-radius:4px;"></span> | Hover effect to emphasize interaction. |
+| **Chart Blue (bar fill)**                     | `rgba(75, 192, 192, 0.6)`     | <span style="display:inline-block;width:20px;height:20px;background:rgba(75, 192, 192, 0.6);border-radius:4px;"></span> | Bar chart color for specialties in stats. |
+| **Chart Blue (bar border)**                   | `rgba(75, 192, 192, 1)`       | <span style="display:inline-block;width:20px;height:20px;background:rgba(75, 192, 192, 1);border-radius:4px;"></span> | Border for bar charts, gives visual contrast. |
+| **Dark Gray (Login button)**                  | `#6c757d`                     | <span style="display:inline-block;width:20px;height:20px;background:#6c757d;border-radius:4px;"></span> | Neutral tone for login button, non-primary action. |
+| **Darker Gray (Login button hover)**          | `#5a6268`                     | <span style="display:inline-block;width:20px;height:20px;background:#5a6268;border-radius:4px;"></span> | Darker hover for subtle feedback. |
+| **Main Text Color**                           | `#333333`                     | <span style="display:inline-block;width:20px;height:20px;background:#333333;border-radius:4px;"></span> | Default text color, ensures readability. |
+| **General Background (body)**                 | `#f4f9fb`                     | <span style="display:inline-block;width:20px;height:20px;background:#f4f9fb;border-radius:4px;border:1px solid #ccc;"></span> | Soft light blue, provides gentle contrast with white containers. |
+| **Card/Container Background**                 | `#ffffff`                     | <span style="display:inline-block;width:20px;height:20px;background:#ffffff;border-radius:4px;border:1px solid #ccc;"></span> | Used for containers, cards, and content areas. |
+| **Warning Yellow (Edit button)**              | `#ffc107`                     | <span style="display:inline-block;width:20px;height:20px;background:#ffc107;border-radius:4px;"></span> | Highlights the edit button, suggests caution. |
+| **Alert Red (Delete button)**                 | `#dc3545`                     | <span style="display:inline-block;width:20px;height:20px;background:#dc3545;border-radius:4px;"></span> | Used for delete actions, standard danger color. |
+| **Secondary Gray (Past appointments button)** | `#6c757d`                     | <span style="display:inline-block;width:20px;height:20px;background:#6c757d;border-radius:4px;"></span> | Also used for other minor actions. |
+| **Soft Shadow (Containers)**                  | `rgba(0, 0, 0, 0.1)`          | <span style="display:inline-block;width:20px;height:20px;background:rgba(0,0,0,0.1);border-radius:4px;"></span> | Adds depth and layering to cards and headers. |
+
+
 
 ### Why this palette?
 
