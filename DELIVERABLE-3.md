@@ -4,7 +4,7 @@
    1.1 [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#11-deployment-diagram)  
    1.2 [Component Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#12-component-diagram)  
    1.3 [Data Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#13-data-diagram)
-2. [Mockup](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#2-mockups)
+2. [Corporate Image](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3#2-corporate-image)
 3. [Repository](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#3-repository)
 4. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#4-video)  
 5. [Project Management](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#5-project-management)  
@@ -28,11 +28,12 @@
 ## 4. Video
 [Video](https://youtu.be/8rG4TUQbSfg?feature=shared)
 ## 5. Project Management
-* [Weekly 4 - 19/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-4)
-* [Weekly 5 - 27/02/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-5)
-* [Weekly 6 - 03/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-6)
-* [Weekly 7 - 11/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-7)
-* [Retrospective 2](https://github.com/Eromero1907/PREVENTIX/wiki/RETROSPECTIVE-2)
+* [Weekly 8 - 19/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-8)
+* [Weekly 9 - 27/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-9)
+* [Weekly 10 - 02/04/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-10)
+* [Weekly 11 - 08/04/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-11)
+* [Weekly 12 - 21/04/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-12)
+* [Retrospective 3](https://github.com/Eromero1907/PREVENTIX/wiki/RETROSPECTIVE-3)
 
 
 
