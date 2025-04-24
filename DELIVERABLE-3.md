@@ -4,7 +4,7 @@
    1.1 [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#11-deployment-diagram)  
    1.2 [Component Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#12-component-diagram)  
    1.3 [Data Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#13-data-diagram)
-2. [Corporate Image](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3/_edit#2-corporate-image)
+2. [Mockup](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#2-mockups)
 3. [Repository](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#3-repository)
 4. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#4-video)  
 5. [Project Management](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#5-project-management)  
@@ -13,13 +13,10 @@
 ### 1.1 Deployment Diagram
 ![image](https://github.com/user-attachments/assets/cf326e07-92d7-41e3-960d-e95895a881c0)
 ### 1.2 Component Diagram
-![image](https://github.com/user-attachments/assets/d2da1371-f292-4a52-a5b4-d0d9c6d0e444)
+![image](https://github.com/user-attachments/assets/5ceeeb4c-7834-4247-b52b-f4854ede6550)
 ### 1.3 Data Diagram
 ![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
-## 2. Corporate Image
-![image](https://github.com/user-attachments/assets/53f994ec-83d7-4d70-a892-b8e5071a48ab)
-### Slogan
-> **"Salud conectada. Prevención consciente"**
+## 2. Mockup
 
 ## 3. Repository
 [Preventix Repository](https://github.com/Eromero1907/PREVENTIX/)
