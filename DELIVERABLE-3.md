@@ -13,7 +13,7 @@
 ### 1.1 Deployment Diagram
 ![image](https://github.com/user-attachments/assets/cf326e07-92d7-41e3-960d-e95895a881c0)
 ### 1.2 Component Diagram
-![image](https://github.com/user-attachments/assets/5ceeeb4c-7834-4247-b52b-f4854ede6550)
+![image](https://github.com/user-attachments/assets/6b7ac8ce-a8c2-4cf4-8fd4-2b3255d247b3)
 ### 1.3 Data Diagram
 ![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
 ## 2. Corporate Image
