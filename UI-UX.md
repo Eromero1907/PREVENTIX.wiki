@@ -6,7 +6,7 @@ The brand is called **Preventix**.
 
 ## Slogan
 
-> **"Connected health. Conscious prevention."**
+> **"Salud conectada. Prevención consciente"**
 
 This message reflects three core values:
 - Modern technology (*connected health*)
