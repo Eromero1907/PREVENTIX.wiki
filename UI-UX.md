@@ -15,9 +15,7 @@ This message reflects three core values:
 
 ---
 
-## Color Palette
-
-### 🎨 Color Palette - Preventix
+## Color Palette - Preventix
 
 | Color / Usage                                 | HEX / RGBA Code               | Preview | Notes |
 |-----------------------------------------------|-------------------------------|---------|-------|
