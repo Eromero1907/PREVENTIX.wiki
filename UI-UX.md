@@ -58,7 +58,7 @@ This message reflects three core values:
 
 | Usability Principle                          | Rating (1 to 5) | Photo |
 |----------------------------------------------|----------------|--------|
-| 1) Visibility of system status              |        2        |
+| 1) Visibility of system status              |        2        |![image](https://github.com/user-attachments/assets/d14581d9-010e-46c6-94fe-e8cbcc7893f0) |
 | 2) User language  |        3        |
 | 3) User control and freedom                 |        5        |
 | 4) Consistency and standards                |        4        |
