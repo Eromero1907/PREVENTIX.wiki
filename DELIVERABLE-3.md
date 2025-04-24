@@ -16,7 +16,12 @@
 ![image](https://github.com/user-attachments/assets/5ceeeb4c-7834-4247-b52b-f4854ede6550)
 ### 1.3 Data Diagram
 ![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
-## 2. Mockup
+## 2. Corporate Image
+![image](https://github.com/user-attachments/assets/1bc135fd-c1f1-4f90-8aa9-2ef27e21c102)
+### Slogan
+
+### Evidence
+![image](https://github.com/user-attachments/assets/7942b3ee-06c4-48b9-816a-bb4dc986d25b)
 
 ## 3. Repository
 [Preventix Repository](https://github.com/Eromero1907/PREVENTIX/)
