@@ -17,9 +17,9 @@
 ### 1.3 Data Diagram
 ![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
 ## 2. Corporate Image
-![image](https://github.com/user-attachments/assets/1bc135fd-c1f1-4f90-8aa9-2ef27e21c102)
+![image](https://github.com/user-attachments/assets/b81d20a1-34eb-4dde-9504-8cf70a6a35eb)
 ### Slogan
-
+> **"Salud conectada. Prevención consciente"**
 ### Evidence
 ![image](https://github.com/user-attachments/assets/7942b3ee-06c4-48b9-816a-bb4dc986d25b)
 
