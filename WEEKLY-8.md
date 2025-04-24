@@ -16,4 +16,4 @@ I worked on debugging and enhancing the prescription editing and deletion workfl
 There were some inconsistencies between the form validation in the backend and the frontend expectations, which caused confusion in user feedback messages.
 
 ## What will we do next week?
-I will help lead a comprehensive review of the current application to prepare for the upcoming frontend improvements
+I will help lead a comprehensive review of the current application to prepare for the upcoming frontend improvements.
