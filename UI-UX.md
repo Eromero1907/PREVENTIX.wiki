@@ -60,7 +60,7 @@ This message reflects three core values:
 |----------------------------------------------|----------------|--------|
 | 1) Visibility of system status              |        2        | ![image](https://github.com/user-attachments/assets/d14581d9-010e-46c6-94fe-e8cbcc7893f0) |
 | 2) User language  |        3        | ![image](https://github.com/user-attachments/assets/d1fd0a5b-d4d7-4546-8fb6-1ca5ff838b69) |
-| 3) User control and freedom                 |        5        |
+| 3) User control and freedom                 |        5        | ![image](https://github.com/user-attachments/assets/a0573b2d-b753-4f0e-9804-ea33826d2e88) ![image](https://github.com/user-attachments/assets/71fa4bf3-e4bb-494a-afb1-4b006d811fd4) |
 | 4) Consistency and standards                |        4        |
 | 5) Error prevention                         |        5        |
 | 6) Minimize user memory load                |        5        | ![image](https://github.com/user-attachments/assets/1742c0f7-0737-4349-9b5e-0dc3627b77ec) |
