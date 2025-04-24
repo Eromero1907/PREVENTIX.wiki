@@ -26,7 +26,7 @@
 ## 3. Repository
 [Preventix Repository](https://github.com/Eromero1907/PREVENTIX/)
 ## 4. Video
-[Video](https://youtu.be/8rG4TUQbSfg?feature=shared)
+[Video](https://youtu.be/8rG4TUQbSfg?feature=shared)](https://youtu.be/p800dqIr4uc)
 ## 5. Project Management
 * [Weekly 8 - 19/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-8)
 * [Weekly 9 - 27/03/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-9)
