@@ -58,13 +58,13 @@ This message reflects three core values:
 
 | Usability Principle                          | Rating (1 to 5) | Photo |
 |----------------------------------------------|----------------|--------|
-| 1) Visibility of system status              |        2        |![image](https://github.com/user-attachments/assets/d14581d9-010e-46c6-94fe-e8cbcc7893f0) |
-| 2) User language  |        3        |
+| 1) Visibility of system status              |        2        | ![image](https://github.com/user-attachments/assets/d14581d9-010e-46c6-94fe-e8cbcc7893f0) |
+| 2) User language  |        3        | ![image](https://github.com/user-attachments/assets/d1fd0a5b-d4d7-4546-8fb6-1ca5ff838b69) 1
 | 3) User control and freedom                 |        5        |
 | 4) Consistency and standards                |        4        |
 | 5) Error prevention                         |        5        |
-| 6) Minimize user memory load                |        5        |![image](https://github.com/user-attachments/assets/1742c0f7-0737-4349-9b5e-0dc3627b77ec) |
+| 6) Minimize user memory load                |        5        | ![image](https://github.com/user-attachments/assets/1742c0f7-0737-4349-9b5e-0dc3627b77ec) |
 | 7) Flexibility and efficiency of use        |        3        | 
-| 8) Aesthetic and minimalist design          |        5        |![image](https://github.com/user-attachments/assets/67f5cef8-01df-4d2b-8b73-3f99141bf0c3) |
+| 8) Aesthetic and minimalist design          |        5        | ![image](https://github.com/user-attachments/assets/67f5cef8-01df-4d2b-8b73-3f99141bf0c3) |
 | 9) Help users recognize, diagnose, and recover from errors | 3 |
 | 10) Help and documentation                  |        1        |
