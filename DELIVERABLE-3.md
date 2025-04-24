@@ -1,13 +1,13 @@
 # Deliverable 3: Solution design + Functionality preview
 ## Table of Contents
-1. [Architecture & Data](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#1-architecture--data)  
-   1.1 [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#11-deployment-diagram)  
-   1.2 [Component Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#12-component-diagram)  
-   1.3 [Data Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#13-data-diagram)
+1. [Architecture & Data](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3/_edit#1-architecture--data)  
+   1.1 [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3/_edit#11-deployment-diagram)  
+   1.2 [Component Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3/_edit#12-component-diagram)  
+   1.3 [Data Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3/_edit#13-data-diagram)
 2. [Corporate Image](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3#2-corporate-image)
-3. [Repository](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#3-repository)
-4. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#4-video)  
-5. [Project Management](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-2/_edit#5-project-management)  
+3. [Repository](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3/_edit#3-repository)
+4. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3/_edit#4-video)  
+5. [Project Management](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-3/_edit#5-project-management)  
 
 ## 1. Architecture & Data
 ### 1.1 Deployment Diagram
