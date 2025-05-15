@@ -11,7 +11,7 @@ One challenge was ensuring profile updates were secure and didn’t conflict wit
 ## What did we do this week?
 I implemented additional profile fields and integrated them with the backend logic so they can be used in reminders and future personalized features. I also reviewed and optimized calendar loading performance.
 
-##What problems did we have?
+## What problems did we have?
 A few minor bugs appeared when editing profile data while logged in, especially with session state not refreshing immediately. Fixing this required syncing front-end and back-end state more tightly.
 
-##What will we do next week?
+## What will we do next week?
