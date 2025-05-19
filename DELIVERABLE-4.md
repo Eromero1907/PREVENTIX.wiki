@@ -52,6 +52,7 @@
 ## 2. System Design
 ### 2.1 Deployment Diagram
 ![image](https://github.com/user-attachments/assets/19e4c385-85f4-46d9-9a2f-cc8b6e59a66b)
+
 Both Requirements.txt and devices were corrected and full checked
 ### 2.2 Component Diagram
 
