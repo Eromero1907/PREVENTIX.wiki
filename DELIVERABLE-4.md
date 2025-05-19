@@ -1,0 +1,45 @@
+# Table of Contents
+* [Project Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/project-requirements)
+*
+*
+
+## Project Requirements
+| Requirement identifier | Requirement Description| Developed(Yes/No) | Sprint |
+|------------------------|------------------------|-------------------|--------|
+|FR1 | The Preventix system shall provide the user with the ability to register an account, including personal information such as name, email, phone number, and password. | Yes | 1 |
+|FR2 | The Preventix system shall provide the user with the ability to log in using their registered email and password. | Yes | 1 |
+|FR3 | The Preventix system shall provide the user with the ability to schedule an appointment by selecting the date, time, and healthcare provider. | Yes | 1 |
+|FR4 | If an appointment is approaching, then the Preventix system should provide automated reminders to the user via email or in-app notifications. | No | --- |
+|FR5 | The Preventix system shall provide the ability to save and retrieve medical records securely. | Yes | 1 |
+|FR6 | The Preventix system could provide the ability to integrate with popular calendar services (e.g., Google Calendar, Outlook). | No | --- |
+|FR7 |The Preventix system should provide a personalized health dashboard displaying key health metrics and appointment summaries. | Yes | 3 |
+|FR8 | The system shall ensure secure data storage through encryption and strict access controls. | No | --- |
+|FR9 | The Preventix system should provide the ability to sync data seamlessly across devices. | Yes | 2 |
+|FR10 | The Preventix system could provide the ability to create prescriptions. | Yes | 2 |
+|FR11 | The Preventix system shall provide the ability to upload and securely store these documents. | Yes | 2 |
+|FR12 | The Preventix system should provide the ability to alert designated emergency contacts. | No | --- |
+|FR13 | The Preventix system should provide a personalized health dashboard displaying key health metrics and appointment summaries. | Yes | 3 |
+|FR14 | If a user prefers audio reminders, then the Preventix system should provide audio notifications for upcoming appointments and health alerts. | No | --- |
+|FR15 | The Preventix system could provide a search feature to locate healthcare professionals based on specialty, location, and availability. | No | --- |
+|FR16 | The Preventix system could provide a symptom tracker to log and analyze health data over time. | No | --- |
+|FR17 | If a user is at risk of specific medical conditions, then the Preventix system could provide medical alerts based on personal health data and risk factors. | No | --- |
+|FR18 | The Preventix system could provide personalized health tips and preventive recommendations based on their medical history and lifestyle. | No | --- |
+|FR19 | If a user wants to change an existing appointment, then the Preventix system could provide the ability to reschedule appointments with ease | Yes | 2 |
+|FR20 | The Preventix system could provide the ability to book, view, and modify appointments for multiple family members under a single account. | No | --- |
+|FR21 | The system must allow the user to delete a previously scheduled appointment. | Yes | 1 |
+|FR22 | We accidentally skipped directly to FR23 in the backlog | --- | --- |
+|FR23 | The system must allow the user to delete specific medical history records. | Yes | 1 |
+|FR24 | The Preventix system should allow users to securely store medical prescriptions within their records. The stored prescriptions should be accessible only to authorized users. | Yes | 2 |
+|FR25 | The Preventix system should allow users to edit their stored medical prescriptions when necessary. Only authorized users should have permission to modify prescription details. | Yes | 2 |
+|FR26 | The Preventix system should allow users to view their stored medical prescriptions in a clear and organized manner. | Yes | 2 |
+|FR27 | The Preventix system should allow users to delete medical prescriptions from their records when necessary. | Yes | 2 |
+|FR28 | The Preventix system could provide the user with the ability to view their personal profile, including information such as their name, contact details, and profile picture. | Yes | 4 |
+|FR29 | The system shall provide the user with the ability to securely log out of their account from any page. | Yes | 3 |
+|FR30 | The system should display an interactive calendar on the user’s dashboard that shows all scheduled appointments | Yes | 3 |
+|FR31 | The system should display a pop-up modal when the user clicks on an appointment in the calendar. | Yes | 3 |
+|FR32 | The system should display a table or chart on the user’s dashboard showing statistics of the most frequently requested appointment types, based on the user's appointment history. | Yes | 3 |
+|FR33 | The system should train a K-Nearest Neighbors (KNN) model using the number of appointments per specialty and the most recent appointment date per specialty, grouped by user. | Yes | 3 |
+|FR34 | The system should save the trained KNN recommendation model as a .pkl file within the project directory for future use. | Yes | 3 |
+|FR35 | The system should generate personalized specialty recommendations for the user based on their appointment history and similar users’ behavior. | Yes | 3 |
+|FR36 | The system should display a list of recommended specialties along with the date of the user’s last appointment for each. | Yes | 3 |
+|FR37 | The Preventix system could provide the user with the ability to update their personal profile, including editing contact details and changing their profile picture | Yes | 4 |
