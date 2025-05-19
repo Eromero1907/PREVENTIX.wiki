@@ -1,9 +1,9 @@
 ## Table of Contents
 1. [Project Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#project-requirements)
-2. [System Design](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#system-design)               
-   2.1 [Deployment Diagram]()                        
-   2.2 [Component Diagram]()                       
-   2.3 [Data Diagram]()                                            
+2. [System Design](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#system-design)          
+   2.1 [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#21-deployment-diagram)                        
+   2.2 [Component Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#22-component-diagram)                       
+   2.3 [Data Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#23-data-diagram)                                            
 3. [Usability Analysis](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#usability-analysis)
 4. [Repository](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#repository)
 5. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#video)
