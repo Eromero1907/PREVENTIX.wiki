@@ -55,7 +55,7 @@
 
 Both Requirements.txt and devices were corrected and full checked
 ### 2.2 Component Diagram
-![image](https://github.com/user-attachments/assets/23cbea39-3492-447f-bbd3-48a4b526fd04)
+![image](https://github.com/user-attachments/assets/e15e5a9b-c2b2-4953-8454-ad9c6af09ad8)
 
 Functions were asigned to its real app, and corectly connected each function to each app
 ### 2.3 Data Diagram
