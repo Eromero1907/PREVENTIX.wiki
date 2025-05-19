@@ -59,8 +59,9 @@ Both Requirements.txt and devices were corrected and full checked
 
 Functions were asigned to its real app, and corectly connected each function to each app
 ### 2.3 Data Diagram
+![image](https://github.com/user-attachments/assets/837aaf4a-29a3-40ff-8740-7459f35170fc)
 
-
+Data diagram was checked and each attribute was correctly located
 ## 3. Usability Analysis
 | Comment / Observation                                                              | Possible Improvement Action                                                | Improvement Implementation (Yes / No) |
 |-------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|----------------------------------------|
