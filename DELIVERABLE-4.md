@@ -2,8 +2,6 @@
 1. [Project Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#1-project-requirements)
 2. [System Design](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#2-system-design)          
    2.1 [Deployment Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#21-deployment-diagram)
-
-![image](https://github.com/user-attachments/assets/f2472c6e-420a-4d29-a3f2-eb450453e978)                        
    2.2 [Component Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#22-component-diagram)                       
    2.3 [Data Diagram](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#23-data-diagram)                                            
 3. [Usability Analysis](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#3-usability-analysis)
@@ -53,6 +51,7 @@
 |FR37 | The Preventix system could provide the user with the ability to update their personal profile, including editing contact details and changing their profile picture | Yes | 4 |
 ## 2. System Design
 ### 2.1 Deployment Diagram
+![image](https://github.com/user-attachments/assets/19e4c385-85f4-46d9-9a2f-cc8b6e59a66b)
 
 ### 2.2 Component Diagram
 
