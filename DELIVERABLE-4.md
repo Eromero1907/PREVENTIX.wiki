@@ -1,9 +1,9 @@
 ## Table of Contents
 1. [Project Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#project-requirements)
 2. [System Design](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#system-design)               
-   2.1 [Deployment View]()                        
-   2.2 [Implementation View]()                       
-   2.3 [Data Model]()                                            
+   2.1 [Deployment Diagram]()                        
+   2.2 [Component Diagram]()                       
+   2.3 [Data Diagram]()                                            
 3. [Usability Analysis](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#usability-analysis)
 4. [Repository](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#repository)
 5. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#video)
@@ -50,9 +50,9 @@
 |FR36 | The system should display a list of recommended specialties along with the date of the user’s last appointment for each. | Yes | 3 |
 |FR37 | The Preventix system could provide the user with the ability to update their personal profile, including editing contact details and changing their profile picture | Yes | 4 |
 ## 2.  System Design
-### 2.1 Deployment View
+### 2.1 Deployment Diagram
 
-### 2.2 Implementation View
+### 2.2 Component Diagram
 
 ### 2.3 Data Diagram
 
