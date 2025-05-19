@@ -1,9 +1,15 @@
-# Table of Contents
-* [Project Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#project-requirements)
-*
-*
+## Table of Contents
+1. [Project Requirements](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#project-requirements)
+2. [System Design](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#system-design)               
+   2.1 [Deployment View]()                        
+   2.2 [Implementation View]()                       
+   2.3 [Data Model]()                                            
+3. [Usability Analysis](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#usability-analysis)
+4. [Repository](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#repository)
+5. [Video](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#video)
+6. [Project Management](https://github.com/Eromero1907/PREVENTIX/wiki/DELIVERABLE-4#project-management)
 
-## Project Requirements
+## 1. Project Requirements
 | Requirement identifier | Requirement Description| Developed(Yes/No) | Sprint |
 |------------------------|------------------------|-------------------|--------|
 |FR1 | The Preventix system shall provide the user with the ability to register an account, including personal information such as name, email, phone number, and password. | Yes | 1 |
@@ -43,9 +49,15 @@
 |FR35 | The system should generate personalized specialty recommendations for the user based on their appointment history and similar users’ behavior. | Yes | 3 |
 |FR36 | The system should display a list of recommended specialties along with the date of the user’s last appointment for each. | Yes | 3 |
 |FR37 | The Preventix system could provide the user with the ability to update their personal profile, including editing contact details and changing their profile picture | Yes | 4 |
-## System Design
+## 2.  System Design
+### 2.1 Deployment View
 
-## Usability Analysis
+### 2.2 Implementation View
+
+### 2.3 Data Diagram
+
+
+## 3. Usability Analysis
 | Comment / Observation                                                              | Possible Improvement Action                                                | Improvement Implementation (Yes / No) |
 |-------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|----------------------------------------|
 | Some users didn’t realize they could click on calendar events to see details.      | Add a tooltip or visual indicator (e.g., a pointer cursor or hover effect). | Yes                                    |
@@ -54,12 +66,12 @@
 | Users didn’t notice reminders about upcoming appointments.                         | Display a fixed section in the dashboard with upcoming appointment alerts.  | No                                     |
 | The statistics table was hard to interpret for some users.                         | Add a descriptive title and a short explanation of the table's content.     | No                                     |
 
-## Repository
+## 4. Repository
 [Repository](https://github.com/Eromero1907/PREVENTIX)
 
-## Video
+## 5. Video
 [Video]()
-## Project Management
+## 6. Project Management
 * [Backlog](https://github.com/users/Eromero1907/projects/1)
 * [Weekly 13 - 29/04/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-13)
 * [Weekly 14 - 06/05/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-14)
