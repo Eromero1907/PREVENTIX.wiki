@@ -49,7 +49,7 @@
 |FR35 | The system should generate personalized specialty recommendations for the user based on their appointment history and similar users’ behavior. | Yes | 3 |
 |FR36 | The system should display a list of recommended specialties along with the date of the user’s last appointment for each. | Yes | 3 |
 |FR37 | The Preventix system could provide the user with the ability to update their personal profile, including editing contact details and changing their profile picture | Yes | 4 |
-## 2.  System Design
+## 2. System Design
 ### 2.1 Deployment Diagram
 
 ### 2.2 Component Diagram
