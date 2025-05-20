@@ -75,7 +75,7 @@ Data diagram was checked and each attribute was correctly located
 [Repository](https://github.com/Eromero1907/PREVENTIX)
 
 ## 5. Video
-[Video]()
+[Video](https://youtu.be/yssWZcStmcc?si=K_MfGuYZ5J_cH_sR)
 ## 6. Project Management
 * [Backlog](https://github.com/users/Eromero1907/projects/1)
 * [Weekly 13 - 29/04/2025](https://github.com/Eromero1907/PREVENTIX/wiki/WEEKLY-13)
